@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bodega Vinos Argus - Productores de vinos premium en Santa Lucía, San Juan. Viñedos propios y tradición familiar desde 2004.">
+    <meta name="keywords" content="bodega, vinos argentinos, viñedos santa lucía, vinos san juan, bodega familiar">
+    <title>Bodega Vinos Argus - Inicio | Vinos de Nuestros Viñedos</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-amber-50">
+    
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3 fade-in">
+                    <svg class="w-10 h-10 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                    </svg>
+                    <div>
+                        <h1 class="text-3xl font-serif font-bold text-amber-100">Bodega Vinos Argus</h1>
+                        <p class="text-sm text-amber-300 italic">Viñedos en Santa Lucía, San Juan</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-1">
+                    <a href="home.html" class="px-4 py-2 rounded bg-amber-600 text-white font-semibold transition-all">Inicio</a>
+                    <a href="nosotros.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestra Bodega</a>
+                    <a href="vinos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestros Vinos</a>
+                    <a href="vinedos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Viñedos</a>
+                    <a href="visitas.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Visitanos</a>
+                    <a href="blog.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Noticias</a>
+                    <a href="contacto.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Contacto</a>
+                </nav>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-amber-100">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden">
+        <div class="flex flex-col p-6 space-y-4">
+            <button id="close-mobile-menu" class="self-end text-amber-100 mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <a href="home.html" class="px-4 py-3 rounded bg-amber-600 text-white font-semibold">Inicio</a>
+            <a href="nosotros.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestra Bodega</a>
+            <a href="vinos.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestros Vinos</a>
+            <a href="vinedos.html" class="px-4 py-3 rounded hover:bg-red-700">Viñedos</a>
+            <a href="visitas.html" class="px-4 py-3 rounded hover:bg-red-700">Visitanos</a>
+            <a href="blog.html" class="px-4 py-3 rounded hover:bg-red-700">Noticias</a>
+            <a href="contacto.html" class="px-4 py-3 rounded hover:bg-red-700">Contacto</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        
+        <!-- Hero Section -->
+        <div class="hero relative bg-gradient-to-br from-red-900 to-red-800 rounded-lg shadow-2xl overflow-hidden mb-12 reveal">
+            <div class="absolute inset-0 opacity-10 pattern-bg"></div>
+            <div class="relative px-8 py-16 md:py-24 text-center">
+                <div class="text-6xl mb-6">🍇</div>
+                <h2 class="text-5xl md:text-6xl font-serif font-bold text-amber-100 mb-4 fade-in text-shadow">
+                    Bienvenidos a Bodega Vinos Argus
+                </h2>
+                <p class="text-xl md:text-2xl text-amber-200 mb-4 max-w-3xl mx-auto fade-in delay-2">
+                    Productores de vinos premium desde nuestros viñedos en Santa Lucía, San Juan
+                </p>
+                <p class="text-lg text-amber-300 mb-8 max-w-2xl mx-auto fade-in delay-3">
+                    Tradición familiar • Viñedos propios • Pasión por el vino argentino
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 fade-in delay-4">
+                    <a href="vinos.html" class="btn btn-primary">
+                        Conocé Nuestros Vinos
+                    </a>
+                    <a href="visitas.html" class="btn btn-secondary">
+                        Visitá la Bodega
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nuestra Esencia -->
+        <div class="card box-shadow-lg p-8 md:p-12 mb-12 reveal">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4 slide-in-left">
+                    <h3 class="text-4xl font-serif font-bold text-red-900 mb-6">Nuestra Esencia</h3>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        <span class="font-bold text-red-900 text-2xl">Bodega Vinos Argus</span> nace del sueño de una 
+                        familia apasionada por el vino y la tierra de Santa Lucía.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Desde nuestros viñedos en el corazón de San Juan, elaboramos vinos que expresan el carácter 
+                        único de nuestro terroir. Cada botella es el resultado de un trabajo cuidadoso, desde la vid 
+                        hasta la copa.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Con más de 20 años de experiencia vitivinícola, combinamos técnicas tradicionales con 
+                        innovación enológica para crear vinos de excelente calidad que reflejan nuestra pasión 
+                        y dedicación.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-4">
+                        <div class="bg-amber-100 px-4 py-2 rounded-lg border-l-4 border-amber-600">
+                            <p class="font-bold text-red-900">🍇 Viñedos Propios</p>
+                        </div>
+                        <div class="bg-amber-100 px-4 py-2 rounded-lg border-l-4 border-amber-600">
+                            <p class="font-bold text-red-900">🏆 20+ Años</p>
+                        </div>
+                        <div class="bg-amber-100 px-4 py-2 rounded-lg border-l-4 border-amber-600">
+                            <p class="font-bold text-red-900">❤️ Familia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-in-right">
+                    <div class="bg-gradient-to-br from-red-900 to-red-800 rounded-lg p-8 text-amber-100">
+                        <div class="text-center mb-6">
+                            <div class="text-7xl mb-4">🍷</div>
+                            <h4 class="text-2xl font-bold text-amber-300">De la Vid a la Copa</h4>
+                        </div>
+                        <ul class="space-y-4 text-amber-100">
+                            <li class="flex items-start">
+                                <span class="text-amber-300 mr-3 text-xl">✓</span>
+                                <span>Control total del proceso de elaboración</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-300 mr-3 text-xl">✓</span>
+                                <span>Cosecha manual seleccionada</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-300 mr-3 text-xl">✓</span>
+                                <span>Barricas de roble francés y americano</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-amber-300 mr-3 text-xl">✓</span>
+                                <span>Embotellado en bodega</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nuestras Líneas de Vinos -->
+        <div class="mb-12">
+            <div class="text-center mb-8 reveal">
+                <h3 class="text-4xl font-serif font-bold text-red-900 mb-4">Nuestras Líneas de Vino</h3>
+                <div class="w-24 h-1 bg-amber-600 mx-auto mb-4"></div>
+                <p class="text-xl text-gray-700">Descubrí la diversidad de nuestros viñedos</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Línea Reserva -->
+                <div class="card card-wine reveal delay-1">
+                    <div class="bg-gradient-to-br from-red-900 to-red-800 p-8 text-center">
+                        <div class="text-7xl mb-4 bounce">🍷</div>
+                        <h4 class="text-2xl font-bold text-amber-100">Línea Reserva</h4>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4 leading-relaxed">
+                            Nuestros vinos de mayor expresión. Selección de las mejores uvas de nuestros viñedos, 
+                            con crianza prolongada en barrica.
+                        </p>
+                        <ul class="text-sm text-gray-600 space-y-2 mb-4">
+                            <li>• Malbec Reserva</li>
+                            <li>• Cabernet Sauvignon Reserva</li>
+                            <li>• Blend Argus Reserva</li>
+                        </ul>
+                        <a href="vinos.html#reserva" class="btn btn-primary w-full text-center block">Ver Línea Reserva</a>
+                    </div>
+                </div>
+
+                <!-- Línea Clásica -->
+                <div class="card card-wine reveal delay-2">
+                    <div class="bg-gradient-to-br from-amber-700 to-yellow-600 p-8 text-center">
+                        <div class="text-7xl mb-4 bounce" style="animation-delay: 0.2s;">🥂</div>
+                        <h4 class="text-2xl font-bold text-amber-100">Línea Clásica</h4>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4 leading-relaxed">
+                            Vinos jóvenes y frescos que expresan el carácter de nuestras variedades. 
+                            Perfectos para disfrutar en cualquier ocasión.
+                        </p>
+                        <ul class="text-sm text-gray-600 space-y-2 mb-4">
+                            <li>• Malbec Clásico</li>
+                            <li>• Chardonnay</li>
+                            <li>• Torrontés</li>
+                        </ul>
+                        <a href="vinos.html#clasica" class="btn btn-primary w-full text-center block">Ver Línea Clásica</a>
+                    </div>
+                </div>
+
+                <!-- Línea Especial -->
+                <div class="card card-wine reveal delay-3">
+                    <div class="bg-gradient-to-br from-purple-900 to-indigo-800 p-8 text-center">
+                        <div class="text-7xl mb-4 bounce" style="animation-delay: 0.4s;">⭐</div>
+                        <h4 class="text-2xl font-bold text-amber-100">Línea Especial</h4>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4 leading-relaxed">
+                            Ediciones limitadas y vinos de autor. Productos únicos que representan 
+                            la máxima expresión de nuestra bodega.
+                        </p>
+                        <ul class="text-sm text-gray-600 space-y-2 mb-4">
+                            <li>• Gran Reserva Argus</li>
+                            <li>• Rosé Premium</li>
+                            <li>• Edición Limitada</li>
+                        </ul>
+                        <a href="vinos.html#especial" class="btn btn-primary w-full text-center block">Ver Línea Especial</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Estadísticas -->
+        <div class="grid md:grid-cols-4 gap-6 mb-12">
+            <div class="bg-amber-100 rounded-lg p-6 text-center border-2 border-amber-600 card-hover reveal delay-1">
+                <p class="text-5xl font-bold text-red-900 mb-2 counter" data-target="20">0+</p>
+                <p class="text-gray-700 font-semibold">Años Elaborando</p>
+            </div>
+            <div class="bg-amber-100 rounded-lg p-6 text-center border-2 border-amber-600 card-hover reveal delay-2">
+                <p class="text-5xl font-bold text-red-900 mb-2 counter" data-target="15">0</p>
+                <p class="text-gray-700 font-semibold">Hectáreas de Viñedos</p>
+            </div>
+            <div class="bg-amber-100 rounded-lg p-6 text-center border-2 border-amber-600 card-hover reveal delay-3">
+                <p class="text-5xl font-bold text-red-900 mb-2 counter" data-target="8">0</p>
+                <p class="text-gray-700 font-semibold">Variedades de Uva</p>
+            </div>
+            <div class="bg-amber-100 rounded-lg p-6 text-center border-2 border-amber-600 card-hover reveal delay-4">
+                <p class="text-5xl font-bold text-red-900 mb-2 counter" data-target="50000">0+</p>
+                <p class="text-gray-700 font-semibold">Botellas Anuales</p>
+            </div>
+        </div>
+
+        <!-- Visitá Nuestra Bodega -->
+        <div class="bg-gradient-to-br from-red-900 to-red-800 rounded-lg shadow-xl p-12 text-center text-amber-100 reveal mb-12">
+            <div class="text-6xl mb-6">🏛️</div>
+            <h3 class="text-4xl font-serif font-bold mb-4">Visitá Nuestra Bodega</h3>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Conocé nuestros viñedos, el proceso de elaboración y degustá nuestros vinos 
+                en un tour guiado por nuestra bodega.
+            </p>
+            <div class="bg-amber-600 rounded-lg p-6 max-w-xl mx-auto mb-6">
+                <h4 class="text-2xl font-bold mb-4">Tours Disponibles</h4>
+                <ul class="text-left space-y-3">
+                    <li class="flex items-center">
+                        <span class="text-2xl mr-3">🍇</span>
+                        <span><strong>Tour Viñedos:</strong> Recorrido por nuestras plantaciones</span>
+                    </li>
+                    <li class="flex items-center">
+                        <span class="text-2xl mr-3">🏭</span>
+                        <span><strong>Tour Bodega:</strong> Proceso de elaboración completo</span>
+                    </li>
+                    <li class="flex items-center">
+                        <span class="text-2xl mr-3">🍷</span>
+                        <span><strong>Degustación:</strong> Cata de nuestras líneas de vino</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="visitas.html" class="btn btn-primary bg-amber-600 hover:bg-amber-700">
+                    Reservar Tour
+                </a>
+                <a href="contacto.html" class="btn btn-secondary">
+                    Más Información
+                </a>
+            </div>
+        </div>
+
+        <!-- Call to Action Final -->
+        <div class="text-center reveal">
+            <h3 class="text-4xl font-serif font-bold text-red-900 mb-6">Llevá Nuestros Vinos a Tu Mesa</h3>
+            <p class="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+                Comprá directo de bodega o visitanos en Santa Lucía para conocer toda nuestra producción
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="vinos.html" class="btn btn-primary">
+                    Ver Todos los Vinos
+                </a>
+                <a href="contacto.html" class="btn btn-secondary bg-red-900 text-amber-100 border-red-900 hover:bg-red-800">
+                    Contactar Bodega
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 mt-16">
+        <div class="container mx-auto px-4 py-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="w-8 h-8 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                        </svg>
+                        <h3 class="text-xl font-bold">Bodega Vinos Argus</h3>
+                    </div>
+                    <p class="text-amber-200 text-sm">
+                        Productores de vinos premium en Santa Lucía, San Juan. Viñedos propios y tradición familiar.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Navegación</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="home.html" class="hover:text-amber-300 transition-colors">Inicio</a></li>
+                        <li><a href="nosotros.html" class="hover:text-amber-300 transition-colors">Nuestra Bodega</a></li>
+                        <li><a href="vinos.html" class="hover:text-amber-300 transition-colors">Nuestros Vinos</a></li>
+                        <li><a href="vinedos.html" class="hover:text-amber-300 transition-colors">Viñedos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="visitas.html" class="hover:text-amber-300 transition-colors">Visitas y Tours</a></li>
+                        <li><a href="blog.html" class="hover:text-amber-300 transition-colors">Noticias</a></li>
+                        <li><a href="contacto.html" class="hover:text-amber-300 transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-amber-200">
+                        <li>📍 Santa Lucía, San Juan, Argentina</li>
+                        <li>📞 +54 264 XXX-XXXX</li>
+                        <li>✉️ info@bodegavinosargus.com</li>
+                        <li>🕐 Lun-Sáb: 9:00 - 18:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-amber-700 pt-6 text-center text-sm text-amber-200">
+                <p>&copy; 2024 Bodega Vinos Argus. Todos los derechos reservados. | Bebé con moderación. Prohibida su venta a menores de 18 años.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5492641234567" target="_blank" rel="noopener noreferrer" 
+       class="whatsapp-float" 
+       title="Contactanos por WhatsApp">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" style="display: none;" class="fixed bottom-24 right-8 bg-amber-600 hover:bg-amber-700 text-white rounded-full p-3 shadow-lg transition-all z-50">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

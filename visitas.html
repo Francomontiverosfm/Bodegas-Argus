@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visitá Bodega Vinos Argus en Santa Lucía. Tours por viñedos, degustaciones y experiencias enoturísticas.">
+    <meta name="keywords" content="enoturismo, visita bodega, degustación vinos, tour viñedos, santa lucía">
+    <title>Bodega Vinos Argus - Visitanos | Tours y Degustaciones</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-amber-50">
+    
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3 fade-in">
+                    <svg class="w-10 h-10 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                    </svg>
+                    <div>
+                        <h1 class="text-3xl font-serif font-bold">Bodega Vinos Argus</h1>
+                        <p class="text-sm text-amber-300 italic">Viñedos en Santa Lucía, San Juan</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-1">
+                    <a href="home.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Inicio</a>
+                    <a href="nosotros.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestra Bodega</a>
+                    <a href="vinos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestros Vinos</a>
+                    <a href="vinedos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Viñedos</a>
+                    <a href="visitas.html" class="px-4 py-2 rounded bg-amber-600 text-white font-semibold transition-all">Visitanos</a>
+                    <a href="blog.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Noticias</a>
+                    <a href="contacto.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Contacto</a>
+                </nav>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-amber-100">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden">
+        <div class="flex flex-col p-6 space-y-4">
+            <button id="close-mobile-menu" class="self-end text-amber-100 mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <a href="home.html" class="px-4 py-3 rounded hover:bg-red-700">Inicio</a>
+            <a href="nosotros.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestra Bodega</a>
+            <a href="vinos.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestros Vinos</a>
+            <a href="vinedos.html" class="px-4 py-3 rounded hover:bg-red-700">Viñedos</a>
+            <a href="visitas.html" class="px-4 py-3 rounded bg-amber-600 text-white font-semibold">Visitanos</a>
+            <a href="blog.html" class="px-4 py-3 rounded hover:bg-red-700">Noticias</a>
+            <a href="contacto.html" class="px-4 py-3 rounded hover:bg-red-700">Contacto</a>
+        </div>
+    </div>
+
+    <main class="container mx-auto px-4 py-8">
+        
+        <!-- Page Title -->
+        <div class="text-center mb-12 reveal">
+            <h2 class="text-5xl font-serif font-bold text-red-900 mb-4 gradient-text">Visitá Nuestra Bodega</h2>
+            <div class="w-24 h-1 bg-amber-600 mx-auto mb-4"></div>
+            <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+                Viví la experiencia completa del vino: desde el viñedo hasta la copa
+            </p>
+        </div>
+
+        <!-- Hero Visitas -->
+        <div class="bg-gradient-to-br from-red-900 to-red-800 rounded-lg shadow-2xl overflow-hidden mb-12 reveal">
+            <div class="px-8 py-16 md:py-20 text-center text-amber-100">
+                <div class="text-7xl mb-6">🏛️</div>
+                <h3 class="text-4xl font-serif font-bold mb-4">Enoturismo en Santa Lucía</h3>
+                <p class="text-xl max-w-3xl mx-auto mb-8 leading-relaxed">
+                    Te invitamos a descubrir cómo elaboramos nuestros vinos en un entorno único. 
+                    Recorré nuestros viñedos, conocé la bodega y degustá nuestras mejores etiquetas.
+                </p>
+                <div class="grid md:grid-cols-3 gap-4 max-w-3xl mx-auto">
+                    <div class="bg-amber-600 rounded-lg p-4">
+                        <p class="font-bold text-lg mb-1">📅 Lunes a Sábado</p>
+                        <p class="text-sm">Tours disponibles</p>
+                    </div>
+                    <div class="bg-amber-600 rounded-lg p-4">
+                        <p class="font-bold text-lg mb-1">⏰ 10:00 - 17:00</p>
+                        <p class="text-sm">Horarios de visita</p>
+                    </div>
+                    <div class="bg-amber-600 rounded-lg p-4">
+                        <p class="font-bold text-lg mb-1">👥 Grupos o Individual</p>
+                        <p class="text-sm">Con reserva previa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nuestros Tours -->
+        <div class="mb-16">
+            <div class="text-center mb-10 reveal">
+                <h3 class="text-4xl font-serif font-bold text-red-900 mb-4">Nuestros Tours</h3>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+                    Elegí la experiencia que más te guste
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Tour Clásico -->
+                <div class="card box-shadow-lg overflow-hidden reveal delay-1">
+                    <div class="bg-gradient-to-br from-amber-600 to-amber-700 p-6 text-center text-white">
+                        <div class="text-6xl mb-3">🍇</div>
+                        <h4 class="text-2xl font-bold mb-2">Tour Clásico</h4>
+                        <p class="text-3xl font-bold mb-1">$8.000</p>
+                        <p class="text-sm">Por persona</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4 text-center italic">La experiencia esencial</p>
+                        <ul class="space-y-3 text-sm text-gray-700 mb-6">
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Recorrido por viñedos (45 min)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Visita a la bodega y proceso de elaboración</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Sala de barricas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Degustación de 3 vinos</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Copa de regalo</span>
+                            </li>
+                        </ul>
+                        <div class="bg-amber-50 p-3 rounded-lg mb-4 text-center">
+                            <p class="text-sm font-semibold text-red-900">⏱️ Duración: 1.5 horas</p>
+                        </div>
+                        <a href="contacto.html" class="btn btn-primary w-full text-center block">Reservar Ahora</a>
+                    </div>
+                </div>
+
+                <!-- Tour Premium -->
+                <div class="card box-shadow-lg overflow-hidden reveal delay-2 border-4 border-amber-600">
+                    <div class="bg-gradient-to-br from-red-900 to-red-800 p-6 text-center text-amber-100 relative">
+                        <div class="absolute top-2 right-2 bg-amber-600 text-white text-xs px-3 py-1 rounded-full font-bold">
+                            MÁS POPULAR
+                        </div>
+                        <div class="text-6xl mb-3">🍷</div>
+                        <h4 class="text-2xl font-bold mb-2">Tour Premium</h4>
+                        <p class="text-3xl font-bold mb-1">$15.000</p>
+                        <p class="text-sm">Por persona</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4 text-center italic font-semibold">La experiencia completa</p>
+                        <ul class="space-y-3 text-sm text-gray-700 mb-6">
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Todo lo del Tour Clásico</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Degustación de 5 vinos incluyendo Reservas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Tabla de quesos y fiambres</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Asesoramiento personalizado del enólogo</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>15% descuento en compras</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Botella de regalo</span>
+                            </li>
+                        </ul>
+                        <div class="bg-amber-50 p-3 rounded-lg mb-4 text-center">
+                            <p class="text-sm font-semibold text-red-900">⏱️ Duración: 2.5 horas</p>
+                        </div>
+                        <a href="contacto.html" class="btn btn-primary w-full text-center block">Reservar Ahora</a>
+                    </div>
+                </div>
+
+                <!-- Tour Exclusivo -->
+                <div class="card box-shadow-lg overflow-hidden reveal delay-3">
+                    <div class="bg-gradient-to-br from-purple-900 to-indigo-900 p-6 text-center text-amber-100">
+                        <div class="text-6xl mb-3">⭐</div>
+                        <h4 class="text-2xl font-bold mb-2">Tour Exclusivo</h4>
+                        <p class="text-3xl font-bold mb-1">$25.000</p>
+                        <p class="text-sm">Por persona</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4 text-center italic font-semibold">La experiencia VIP</p>
+                        <ul class="space-y-3 text-sm text-gray-700 mb-6">
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Tour privado con el enólogo</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Acceso a fincas y parcelas exclusivas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Degustación de 7 vinos incluyendo Línea Especial</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Almuerzo gourmet maridado</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>Workshop de cata profesional</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>20% descuento en compras</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>2 botellas de regalo</span>
+                            </li>
+                        </ul>
+                        <div class="bg-amber-50 p-3 rounded-lg mb-4 text-center">
+                            <p class="text-sm font-semibold text-red-900">⏱️ Duración: 4 horas</p>
+                        </div>
+                        <a href="contacto.html" class="btn btn-primary w-full text-center block">Reservar Ahora</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Experiencias Especiales -->
+        <div class="mb-16">
+            <div class="text-center mb-10 reveal">
+                <h3 class="text-4xl font-serif font-bold text-red-900 mb-4">Experiencias Especiales</h3>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+                    Actividades únicas para amantes del vino
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Cosecha Experience -->
+                <div class="card box-shadow-lg p-6 reveal">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center flex-shrink-0">
+                            <span class="text-4xl">🌾</span>
+                        </div>
+                        <div>
+                            <h4 class="text-2xl font-bold text-red-900 mb-2">Cosecha Experience</h4>
+                            <p class="text-amber-700 font-bold text-xl mb-2">$35.000 por persona</p>
+                            <p class="text-sm text-gray-600">Marzo - Abril</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Participá de la cosecha junto a nuestro equipo. Cortá los racimos, seguí el proceso 
+                        de elaboración y creá tu propio blend.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700 mb-4">
+                        <li>✓ Cosecha manual en viñedos</li>
+                        <li>✓ Seguimiento del proceso de vinificación</li>
+                        <li>✓ Crea tu propio blend (3 botellas personalizadas)</li>
+                        <li>✓ Almuerzo en viñedos</li>
+                        <li>✓ Certificado de participación</li>
+                    </ul>
+                    <div class="bg-amber-50 p-3 rounded-lg mb-4">
+                        <p class="text-sm font-semibold text-red-900">⏱️ Duración: Día completo (8 horas)</p>
+                    </div>
+                    <a href="contacto.html" class="btn btn-primary w-full text-center">Consultar Disponibilidad</a>
+                </div>
+
+                <!-- Picnic entre Viñas -->
+                <div class="card box-shadow-lg p-6 reveal">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <div class="bg-pink-100 w-16 h-16 rounded-full flex items-center justify-center flex-shrink-0">
+                            <span class="text-4xl">🧺</span>
+                        </div>
+                        <div>
+                            <h4 class="text-2xl font-bold text-red-900 mb-2">Picnic entre Viñas</h4>
+                            <p class="text-amber-700 font-bold text-xl mb-2">$18.000 por pareja</p>
+                            <p class="text-sm text-gray-600">Todo el año</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Disfrutá de una experiencia romántica en medio de nuestros viñedos. 
+                        Picnic gourmet con vinos seleccionados.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700 mb-4">
+                        <li>✓ Cesta de picnic completa</li>
+                        <li>✓ Tabla gourmet de quesos y fiambres</li>
+                        <li>✓ Botella de vino Reserva</li>
+                        <li>✓ Ubicación privilegiada entre viñas</li>
+                        <li>✓ Manta y utensilios incluidos</li>
+                        <li>✓ Sesión de fotos profesional</li>
+                    </ul>
+                    <div class="bg-amber-50 p-3 rounded-lg mb-4">
+                        <p class="text-sm font-semibold text-red-900">⏱️ Duración: 2 horas</p>
+                    </div>
+                    <a href="contacto.html" class="btn btn-primary w-full text-center">Reservar Ahora</a>
+                </div>
+
+                <!-- Cata de Cosecha -->
+                <div class="card box-shadow-lg p-6 reveal">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center flex-shrink-0">
+                            <span class="text-4xl">🍷</span>
+                        </div>
+                        <div>
+                            <h4 class="text-2xl font-bold text-red-900 mb-2">Cata Vertical</h4>
+                            <p class="text-amber-700 font-bold text-xl mb-2">$20.000 por persona</p>
+                            <p class="text-sm text-gray-600">Bajo reserva</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Degustá diferentes añadas de nuestro Malbec Reserva y descubrí la evolución 
+                        del vino a través del tiempo.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700 mb-4">
+                        <li>✓ Degustación de 6 añadas diferentes</li>
+                        <li>✓ Guiado por nuestro enólogo</li>
+                        <li>✓ Material didáctico profesional</li>
+                        <li>✓ Tabla de quesos artesanales</li>
+                        <li>✓ Certificado de participación</li>
+                    </ul>
+                    <div class="bg-amber-50 p-3 rounded-lg mb-4">
+                        <p class="text-sm font-semibold text-red-900">⏱️ Duración: 2.5 horas</p>
+                    </div>
+                    <a href="contacto.html" class="btn btn-primary w-full text-center">Consultar Disponibilidad</a>
+                </div>
+
+                <!-- Eventos Corporativos -->
+                <div class="card box-shadow-lg p-6 reveal">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center flex-shrink-0">
+                            <span class="text-4xl">🏢</span>
+                        </div>
+                        <div>
+                            <h4 class="text-2xl font-bold text-red-900 mb-2">Eventos Corporativos</h4>
+                            <p class="text-amber-700 font-bold text-xl mb-2">Precio a consultar</p>
+                            <p class="text-sm text-gray-600">Todo el año</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        Organizamos eventos empresariales únicos en nuestra bodega. Team building, 
+                        cenas de gala, presentaciones de productos.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700 mb-4">
+                        <li>✓ Capacidad hasta 80 personas</li>
+                        <li>✓ Salones equipados con tecnología</li>
+                        <li>✓ Catering personalizado</li>
+                        <li>✓ Actividades de team building</li>
+                        <li>✓ Coordinación integral del evento</li>
+                    </ul>
+                    <div class="bg-amber-50 p-3 rounded-lg mb-4">
+                        <p class="text-sm font-semibold text-red-900">👥 Grupos de 20 a 80 personas</p>
+                    </div>
+                    <a href="contacto.html" class="btn btn-primary w-full text-center">Solicitar Cotización</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Información Práctica -->
+        <div class="card box-shadow-lg p-8 mb-12 reveal">
+            <h3 class="text-3xl font-serif font-bold text-red-900 mb-8 text-center">Información Práctica</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="bg-amber-100 w-12 h-12 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-2xl">📅</span>
+                        </div>
+                        <h4 class="font-bold text-red-900 text-lg">Horarios</h4>
+                    </div>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li><strong>Lunes a Sábado:</strong> 10:00 - 17:00</li>
+                        <li><strong>Domingos y Feriados:</strong> Cerrado</li>
+                        <li><strong>Última visita:</strong> 15:00</li>
+                        <li class="text-amber-700 font-semibold">⚠️ Reserva obligatoria</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="bg-amber-100 w-12 h-12 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-2xl">📍</span>
+                        </div>
+                        <h4 class="font-bold text-red-900 text-lg">Ubicación</h4>
+                    </div>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li><strong>Dirección:</strong> Ruta 40 Km 1234</li>
+                        <li>Santa Lucía, San Juan</li>
+                        <li><strong>A 15 minutos</strong> de San Juan capital</li>
+                        <li><strong>GPS:</strong> -31.5406, -68.4884</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="bg-amber-100 w-12 h-12 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-2xl">ℹ️</span>
+                        </div>
+                        <h4 class="font-bold text-red-900 text-lg">Recomendaciones</h4>
+                    </div>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>✓ Ropa y calzado cómodo</li>
+                        <li>✓ Protector solar y sombrero</li>
+                        <li>✓ Cámara de fotos</li>
+                        <li>✓ Llegar 10 min antes</li>
+                        <li>⚠️ No menores de 18 años</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="bg-gradient-to-br from-red-900 to-red-800 rounded-lg shadow-xl p-12 text-center text-amber-100 reveal">
+            <div class="text-6xl mb-6">🎟️</div>
+            <h3 class="text-4xl font-serif font-bold mb-6">Reservá tu Visita</h3>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Contactanos para reservar tu tour o consultarnos sobre experiencias personalizadas
+            </p>
+            <div class="grid md:grid-cols-3 gap-4 max-w-3xl mx-auto mb-8">
+                <div class="bg-amber-600 rounded-lg p-4">
+                    <p class="font-bold text-lg mb-1">📞 Por Teléfono</p>
+                    <p class="text-sm">+54 264 XXX-XXXX</p>
+                </div>
+                <div class="bg-amber-600 rounded-lg p-4">
+                    <p class="font-bold text-lg mb-1">📧 Por Email</p>
+                    <p class="text-sm">visitas@bodegavinosargus.com</p>
+                </div>
+                <div class="bg-amber-600 rounded-lg p-4">
+                    <p class="font-bold text-lg mb-1">💬 Por WhatsApp</p>
+                    <p class="text-sm">+54 9 264 XXX-XXXX</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="contacto.html" class="btn btn-primary bg-amber-600 hover:bg-amber-700">
+                    Hacer Reserva
+                </a>
+                <a href="https://wa.me/5492641234567" target="_blank" class="btn btn-secondary">
+                    Consultar por WhatsApp
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 mt-16">
+        <div class="container mx-auto px-4 py-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Bodega Vinos Argus</h3>
+                    <p class="text-amber-200 text-sm">Productores de vinos premium en Santa Lucía, San Juan</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Navegación</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="home.html" class="hover:text-amber-300">Inicio</a></li>
+                        <li><a href="nosotros.html" class="hover:text-amber-300">Nuestra Bodega</a></li>
+                        <li><a href="vinos.html" class="hover:text-amber-300">Vinos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="visitas.html" class="hover:text-amber-300">Visitas</a></li>
+                        <li><a href="blog.html" class="hover:text-amber-300">Noticias</a></li>
+                        <li><a href="contacto.html" class="hover:text-amber-300">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Contacto</h4>
+                    <p class="text-sm">📍 Santa Lucía, San Juan</p>
+                    <p class="text-sm">📞 +54 264 XXX-XXXX</p>
+                    <p class="text-sm">✉️ info@bodegavinosargus.com</p>
+                </div>
+            </div>
+            <div class="border-t border-amber-700 pt-6 text-center text-sm">
+                <p>&copy; 2024 Bodega Vinos Argus. Bebé con moderación. Prohibida su venta a menores de 18 años.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5492641234567" class="whatsapp-float">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <button id="back-to-top" style="display: none;" class="fixed bottom-24 right-8 bg-amber-600 hover:bg-amber-700 text-white rounded-full p-3 shadow-lg transition-all z-50">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conocé la historia de Bodega Vinos Argus, nuestra familia, viñedos y proceso de elaboración en Santa Lucía, San Juan.">
+    <meta name="keywords" content="bodega argus, historia, familia vitivinícola, santa lucía, viñedos">
+    <title>Bodega Vinos Argus - Nuestra Bodega | Historia y Tradición</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-amber-50">
+    
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3 fade-in">
+                    <svg class="w-10 h-10 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                    </svg>
+                    <div>
+                        <h1 class="text-3xl font-serif font-bold">Bodega Vinos Argus</h1>
+                        <p class="text-sm text-amber-300 italic">Viñedos en Santa Lucía, San Juan</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-1">
+                    <a href="home.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Inicio</a>
+                    <a href="nosotros.html" class="px-4 py-2 rounded bg-amber-600 text-white font-semibold transition-all">Nuestra Bodega</a>
+                    <a href="vinos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestros Vinos</a>
+                    <a href="vinedos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Viñedos</a>
+                    <a href="visitas.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Visitanos</a>
+                    <a href="blog.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Noticias</a>
+                    <a href="contacto.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Contacto</a>
+                </nav>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-amber-100">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden">
+        <div class="flex flex-col p-6 space-y-4">
+            <button id="close-mobile-menu" class="self-end text-amber-100 mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <a href="home.html" class="px-4 py-3 rounded hover:bg-red-700">Inicio</a>
+            <a href="nosotros.html" class="px-4 py-3 rounded bg-amber-600 text-white font-semibold">Nuestra Bodega</a>
+            <a href="vinos.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestros Vinos</a>
+            <a href="vinedos.html" class="px-4 py-3 rounded hover:bg-red-700">Viñedos</a>
+            <a href="visitas.html" class="px-4 py-3 rounded hover:bg-red-700">Visitanos</a>
+            <a href="blog.html" class="px-4 py-3 rounded hover:bg-red-700">Noticias</a>
+            <a href="contacto.html" class="px-4 py-3 rounded hover:bg-red-700">Contacto</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        
+        <!-- Page Title -->
+        <div class="text-center mb-12 reveal">
+            <h2 class="text-5xl font-serif font-bold text-red-900 mb-4 gradient-text">Nuestra Bodega</h2>
+            <div class="w-24 h-1 bg-amber-600 mx-auto mb-4"></div>
+            <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+                Una historia familiar dedicada a producir vinos de excelencia desde el corazón de Santa Lucía
+            </p>
+        </div>
+
+        <!-- Nuestra Historia -->
+        <div class="card box-shadow-lg p-8 mb-12 reveal">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="space-y-4 text-gray-700 leading-relaxed slide-in-left">
+                    <h3 class="text-3xl font-serif font-bold text-red-900 mb-4">Nuestra Historia</h3>
+                    <p class="text-lg">
+                        <span class="font-bold text-red-900 text-2xl">Bodega Vinos Argus</span> nace en 2004 del sueño 
+                        de la familia Argus: crear vinos que expresen la riqueza del terroir de Santa Lucía.
+                    </p>
+                    <p>
+                        Lo que comenzó como un pequeño proyecto familiar con 3 hectáreas de viñedos, hoy es una bodega 
+                        consolidada que elabora vinos reconocidos en toda la región de Cuyo.
+                    </p>
+                    <p>
+                        Nuestra filosofía siempre ha sido clara: <strong>calidad sobre cantidad</strong>. Cada uva es 
+                        cosechada a mano, cada proceso es cuidadosamente supervisado, y cada botella lleva el sello 
+                        de nuestra pasión por el vino.
+                    </p>
+                    <p>
+                        Ubicados en Santa Lucía, San Juan, nos beneficiamos de un clima privilegiado con más de 300 días 
+                        de sol al año, suelos aluvionales ricos en minerales y la pureza del agua de deshielo de los Andes, 
+                        elementos que otorgan a nuestros vinos características únicas.
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-red-900 to-red-800 rounded-lg p-8 text-amber-100 space-y-6 slide-in-right">
+                    <div class="fade-in delay-1">
+                        <div class="flex items-center mb-3">
+                            <svg class="w-8 h-8 mr-3 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                            </svg>
+                            <h3 class="text-2xl font-bold text-amber-300">Nuestra Misión</h3>
+                        </div>
+                        <p>Elaborar vinos de alta calidad que reflejen el carácter único de nuestro terroir, 
+                        manteniendo el respeto por la tierra y las tradiciones vitivinícolas, mientras innovamos 
+                        con técnicas modernas de vinificación.</p>
+                    </div>
+                    
+                    <div class="fade-in delay-2">
+                        <div class="flex items-center mb-3">
+                            <svg class="w-8 h-8 mr-3 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                            <h3 class="text-2xl font-bold text-amber-300">Nuestra Visión</h3>
+                        </div>
+                        <p>Ser reconocidos como una de las bodegas boutique más prestigiosas de San Juan, 
+                        exportando la excelencia de nuestros vinos al mundo, mientras preservamos el legado 
+                        familiar para las futuras generaciones.</p>
+                    </div>
+                    
+                    <div class="fade-in delay-3">
+                        <div class="flex items-center mb-3">
+                            <svg class="w-8 h-8 mr-3 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <h3 class="text-2xl font-bold text-amber-300">Nuestros Valores</h3>
+                        </div>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>Pasión por la vitivinicultura</li>
+                            <li>Respeto por la tierra y el medio ambiente</li>
+                            <li>Compromiso con la calidad</li>
+                            <li>Tradición familiar</li>
+                            <li>Innovación enológica</li>
+                            <li>Producción sustentable</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timeline de la Bodega -->
+        <div class="card box-shadow-lg p-8 mb-12 reveal">
+            <h3 class="text-3xl font-serif font-bold text-red-900 mb-8 text-center">Nuestra Trayectoria</h3>
+            <div class="space-y-8 max-w-4xl mx-auto">
+                
+                <div class="flex items-start space-x-6 fade-in-up delay-1">
+                    <div class="flex-shrink-0 w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg pulse">
+                        2004
+                    </div>
+                    <div class="flex-1 bg-amber-50 rounded-lg p-6 border-l-4 border-amber-600">
+                        <h4 class="font-bold text-red-900 text-2xl mb-3">🌱 Los Inicios</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            La familia Argus adquiere las primeras 3 hectáreas en Santa Lucía y planta los viñedos 
+                            con variedades Malbec y Cabernet Sauvignon. Se construye una pequeña bodega artesanal 
+                            para las primeras elaboraciones.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-6 fade-in-up delay-2">
+                    <div class="flex-shrink-0 w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg pulse" style="animation-delay: 0.5s;">
+                        2008
+                    </div>
+                    <div class="flex-1 bg-amber-50 rounded-lg p-6 border-l-4 border-amber-600">
+                        <h4 class="font-bold text-red-900 text-2xl mb-3">🍷 Primera Cosecha</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Lanzamiento de nuestro primer vino comercial: Malbec Argus Clásico. La cosecha 2008 
+                            es un éxito y nos motiva a expandir los viñedos. Se incorporan barricas de roble francés 
+                            para la crianza de nuestros vinos reserva.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-6 fade-in-up delay-3">
+                    <div class="flex-shrink-0 w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg pulse" style="animation-delay: 1s;">
+                        2012
+                    </div>
+                    <div class="flex-1 bg-amber-50 rounded-lg p-6 border-l-4 border-amber-600">
+                        <h4 class="font-bold text-red-900 text-2xl mb-3">🏆 Expansión y Reconocimiento</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Expansión a 10 hectáreas con nuevas variedades: Chardonnay, Syrah y Torrontés. 
+                            Nuestro Malbec Reserva recibe su primera medalla de oro en la Feria del Vino de Cuyo. 
+                            Modernización de la bodega con tecnología de punta.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-6 fade-in-up delay-4">
+                    <div class="flex-shrink-0 w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg pulse" style="animation-delay: 1.5s;">
+                        2017
+                    </div>
+                    <div class="flex-1 bg-amber-50 rounded-lg p-6 border-l-4 border-amber-600">
+                        <h4 class="font-bold text-red-900 text-2xl mb-3">🌍 Alcance Regional</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Inauguración de nuestra sala de degustación y apertura de tours para visitantes. 
+                            Inicio de exportaciones a países limítrofes. Lanzamiento de la Línea Especial 
+                            con ediciones limitadas.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-6 fade-in-up delay-5">
+                    <div class="flex-shrink-0 w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg pulse" style="animation-delay: 2s;">
+                        2024
+                    </div>
+                    <div class="flex-1 bg-amber-50 rounded-lg p-6 border-l-4 border-amber-600">
+                        <h4 class="font-bold text-red-900 text-2xl mb-3">🌟 Presente y Futuro</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Con 15 hectáreas de viñedos propios, producimos más de 50,000 botellas anuales. 
+                            Implementación de prácticas sustentables y certificación orgánica en proceso. 
+                            Reconocidos como una de las bodegas boutique más destacadas de San Juan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- El Equipo -->
+        <div class="grid md:grid-cols-2 gap-8 mb-12">
+            <div class="card box-shadow-lg p-8 reveal">
+                <h3 class="text-3xl font-serif font-bold text-red-900 mb-6">La Familia Argus</h3>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    Somos una familia de tres generaciones dedicada al vino. Cada miembro aporta su experiencia 
+                    y pasión al proyecto:
+                </p>
+                <div class="space-y-4">
+                    <div class="bg-amber-50 p-4 rounded-lg border-l-4 border-red-900">
+                        <h4 class="font-bold text-red-900 text-lg mb-1">👨‍🌾 Roberto Argus</h4>
+                        <p class="text-sm text-gray-600 mb-2">Fundador • Viticultor</p>
+                        <p class="text-gray-700 text-sm">Con más de 40 años de experiencia en viticultura, 
+                        Roberto es el corazón de nuestros viñedos.</p>
+                    </div>
+                    <div class="bg-amber-50 p-4 rounded-lg border-l-4 border-red-900">
+                        <h4 class="font-bold text-red-900 text-lg mb-1">🍷 María Soledad Argus</h4>
+                        <p class="text-sm text-gray-600 mb-2">Enóloga • Directora Técnica</p>
+                        <p class="text-gray-700 text-sm">Enóloga graduada, María lidera el proceso de elaboración 
+                        y crianza de nuestros vinos.</p>
+                    </div>
+                    <div class="bg-amber-50 p-4 rounded-lg border-l-4 border-red-900">
+                        <h4 class="font-bold text-red-900 text-lg mb-1">📊 Juan Pablo Argus</h4>
+                        <p class="text-sm text-gray-600 mb-2">Administración y Comercialización</p>
+                        <p class="text-gray-700 text-sm">Encargado de la gestión comercial y relaciones 
+                        con clientes y distribuidores.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card box-shadow-lg p-8 reveal">
+                <h3 class="text-3xl font-serif font-bold text-red-900 mb-6">Nuestro Equipo</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Además de la familia, contamos con un equipo comprometido de profesionales:
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="text-center bg-amber-50 p-4 rounded-lg">
+                        <div class="text-4xl mb-2">👨‍🔬</div>
+                        <p class="font-bold text-red-900">Laboratorio</p>
+                        <p class="text-sm text-gray-600">Control de calidad</p>
+                    </div>
+                    <div class="text-center bg-amber-50 p-4 rounded-lg">
+                        <div class="text-4xl mb-2">🚜</div>
+                        <p class="font-bold text-red-900">Viñedos</p>
+                        <p class="text-sm text-gray-600">Equipo de campo</p>
+                    </div>
+                    <div class="text-center bg-amber-50 p-4 rounded-lg">
+                        <div class="text-4xl mb-2">🏭</div>
+                        <p class="font-bold text-red-900">Bodega</p>
+                        <p class="text-sm text-gray-600">Elaboración</p>
+                    </div>
+                    <div class="text-center bg-amber-50 p-4 rounded-lg">
+                        <div class="text-4xl mb-2">🎯</div>
+                        <p class="font-bold text-red-900">Comercial</p>
+                        <p class="text-sm text-gray-600">Ventas y logística</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Estadísticas -->
+        <div class="grid md:grid-cols-4 gap-6 mb-12">
+            <div class="bg-amber-100 rounded-lg p-6 text-center border-2 border-amber-600 card-hover reveal delay-1">
+                <p class="text-5xl font-bold text-red-900 mb-2 counter" data-target="20">0+</p>
+                <p class="text-gray-700 font-semibold">Años de Historia</p>
+            </div>
+            <div class="bg-amber-100 rounded-lg p-6 text-center border-2 border-amber-600 card-hover reveal delay-2">
+                <p class="text-5xl font-bold text-red-900 mb-2 counter" data-target="15">0</p>
+                <p class="text-gray-700 font-semibold">Hectáreas Propias</p>
+            </div>
+            <div class="bg-amber-100 rounded-lg p-6 text-center border-2 border-amber-600 card-hover reveal delay-3">
+                <p class="text-5xl font-bold text-red-900 mb-2 counter" data-target="50000">0+</p>
+                <p class="text-gray-700 font-semibold">Botellas al Año</p>
+            </div>
+            <div class="bg-amber-100 rounded-lg p-6 text-center border-2 border-amber-600 card-hover reveal delay-4">
+                <p class="text-5xl font-bold text-red-900 mb-2 counter" data-target="8">0</p>
+                <p class="text-gray-700 font-semibold">Variedades de Uva</p>
+            </div>
+        </div>
+
+        <!-- Compromiso -->
+        <div class="bg-gradient-to-br from-red-900 to-red-800 rounded-lg shadow-xl p-12 text-center text-amber-100 reveal">
+            <div class="text-6xl mb-6">🌿</div>
+            <h3 class="text-4xl font-serif font-bold mb-6">Compromiso con la Sustentabilidad</h3>
+            <p class="text-xl mb-8 max-w-3xl mx-auto leading-relaxed">
+                En Bodega Vinos Argus trabajamos en armonía con la naturaleza. Implementamos prácticas sustentables 
+                en nuestros viñedos y bodega para proteger el medio ambiente y asegurar la calidad de nuestros vinos 
+                para las futuras generaciones.
+            </p>
+            <div class="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <div class="bg-amber-600 rounded-lg p-6">
+                    <div class="text-4xl mb-3">💧</div>
+                    <h4 class="font-bold text-xl mb-2">Riego Eficiente</h4>
+                    <p class="text-sm">Sistema de riego por goteo y monitoreo del agua</p>
+                </div>
+                <div class="bg-amber-600 rounded-lg p-6">
+                    <div class="text-4xl mb-3">🌱</div>
+                    <h4 class="font-bold text-xl mb-2">Agricultura Orgánica</h4>
+                    <p class="text-sm">En proceso de certificación orgánica</p>
+                </div>
+                <div class="bg-amber-600 rounded-lg p-6">
+                    <div class="text-4xl mb-3">♻️</div>
+                    <h4 class="font-bold text-xl mb-2">Reciclaje Total</h4>
+                    <p class="text-sm">Gestión responsable de residuos</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="text-center mt-12 reveal">
+            <h3 class="text-4xl font-serif font-bold text-red-900 mb-6">Conocé Nuestra Bodega</h3>
+            <p class="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+                Te invitamos a visitarnos y conocer personalmente nuestros viñedos, bodega y el proceso de elaboración
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="visitas.html" class="btn btn-primary">
+                    Reservar Visita
+                </a>
+                <a href="vinos.html" class="btn btn-secondary bg-red-900 text-amber-100 border-red-900 hover:bg-red-800">
+                    Ver Nuestros Vinos
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 mt-16">
+        <div class="container mx-auto px-4 py-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Bodega Vinos Argus</h3>
+                    <p class="text-amber-200 text-sm">Productores de vinos premium en Santa Lucía, San Juan</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Navegación</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="home.html" class="hover:text-amber-300">Inicio</a></li>
+                        <li><a href="nosotros.html" class="hover:text-amber-300">Nuestra Bodega</a></li>
+                        <li><a href="vinos.html" class="hover:text-amber-300">Vinos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="visitas.html" class="hover:text-amber-300">Visitas</a></li>
+                        <li><a href="blog.html" class="hover:text-amber-300">Noticias</a></li>
+                        <li><a href="contacto.html" class="hover:text-amber-300">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Contacto</h4>
+                    <p class="text-sm">📍 Santa Lucía, San Juan</p>
+                    <p class="text-sm">📞 +54 264 XXX-XXXX</p>
+                    <p class="text-sm">✉️ info@bodegavinosargus.com</p>
+                </div>
+            </div>
+            <div class="border-t border-amber-700 pt-6 text-center text-sm">
+                <p>&copy; 2024 Bodega Vinos Argus. Bebé con moderación. Prohibida su venta a menores de 18 años.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5492641234567" class="whatsapp-float">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <button id="back-to-top" style="display: none;" class="fixed bottom-24 right-8 bg-amber-600 hover:bg-amber-700 text-white rounded-full p-3 shadow-lg transition-all z-50">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

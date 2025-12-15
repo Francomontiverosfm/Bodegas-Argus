@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conocé nuestros viñedos en Santa Lucía, San Juan. 15 hectáreas de viñedos propios con 8 variedades de uva.">
+    <meta name="keywords" content="viñedos argus, santa lucía, terroir san juan, viticultura, malbec">
+    <title>Bodega Vinos Argus - Nuestros Viñedos | Terroir de Santa Lucía</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-amber-50">
+    
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3 fade-in">
+                    <svg class="w-10 h-10 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                    </svg>
+                    <div>
+                        <h1 class="text-3xl font-serif font-bold">Bodega Vinos Argus</h1>
+                        <p class="text-sm text-amber-300 italic">Viñedos en Santa Lucía, San Juan</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-1">
+                    <a href="home.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Inicio</a>
+                    <a href="nosotros.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestra Bodega</a>
+                    <a href="vinos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestros Vinos</a>
+                    <a href="vinedos.html" class="px-4 py-2 rounded bg-amber-600 text-white font-semibold transition-all">Viñedos</a>
+                    <a href="visitas.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Visitanos</a>
+                    <a href="blog.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Noticias</a>
+                    <a href="contacto.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Contacto</a>
+                </nav>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-amber-100">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden">
+        <div class="flex flex-col p-6 space-y-4">
+            <button id="close-mobile-menu" class="self-end text-amber-100 mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <a href="home.html" class="px-4 py-3 rounded hover:bg-red-700">Inicio</a>
+            <a href="nosotros.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestra Bodega</a>
+            <a href="vinos.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestros Vinos</a>
+            <a href="vinedos.html" class="px-4 py-3 rounded bg-amber-600 text-white font-semibold">Viñedos</a>
+            <a href="visitas.html" class="px-4 py-3 rounded hover:bg-red-700">Visitanos</a>
+            <a href="blog.html" class="px-4 py-3 rounded hover:bg-red-700">Noticias</a>
+            <a href="contacto.html" class="px-4 py-3 rounded hover:bg-red-700">Contacto</a>
+        </div>
+    </div>
+
+    <main class="container mx-auto px-4 py-8">
+        
+        <!-- Page Title -->
+        <div class="text-center mb-12 reveal">
+            <h2 class="text-5xl font-serif font-bold text-red-900 mb-4 gradient-text">Nuestros Viñedos</h2>
+            <div class="w-24 h-1 bg-amber-600 mx-auto mb-4"></div>
+            <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+                15 hectáreas de viñedos propios en el corazón de Santa Lucía, donde la tierra y el sol crean vinos únicos
+            </p>
+        </div>
+
+        <!-- Hero Viñedos -->
+        <div class="bg-gradient-to-br from-green-800 to-green-900 rounded-lg shadow-2xl overflow-hidden mb-12 reveal">
+            <div class="px-8 py-16 md:py-20 text-center text-amber-100">
+                <div class="text-7xl mb-6">🍇</div>
+                <h3 class="text-4xl font-serif font-bold mb-4">El Terroir de Santa Lucía</h3>
+                <p class="text-xl max-w-3xl mx-auto mb-8 leading-relaxed">
+                    Nuestros viñedos se benefician de un clima privilegiado con más de 300 días de sol al año, 
+                    amplitud térmica ideal, suelos aluvionales ricos en minerales y agua pura de deshielo de los Andes.
+                </p>
+                <div class="grid md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                    <div class="bg-amber-600 rounded-lg p-4">
+                        <p class="text-3xl font-bold mb-1">300+</p>
+                        <p class="text-sm">Días de Sol</p>
+                    </div>
+                    <div class="bg-amber-600 rounded-lg p-4">
+                        <p class="text-3xl font-bold mb-1">15°C</p>
+                        <p class="text-sm">Amplitud Térmica</p>
+                    </div>
+                    <div class="bg-amber-600 rounded-lg p-4">
+                        <p class="text-3xl font-bold mb-1">650m</p>
+                        <p class="text-sm">Altitud</p>
+                    </div>
+                    <div class="bg-amber-600 rounded-lg p-4">
+                        <p class="text-3xl font-bold mb-1">200mm</p>
+                        <p class="text-sm">Lluvia Anual</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nuestras Fincas -->
+        <div class="mb-16">
+            <div class="text-center mb-10 reveal">
+                <h3 class="text-4xl font-serif font-bold text-red-900 mb-4">Nuestras Fincas</h3>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+                    Tres fincas únicas, cada una con características especiales que aportan personalidad a nuestros vinos
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                
+                <!-- Finca Los Altos -->
+                <div class="card box-shadow-lg overflow-hidden reveal">
+                    <div class="grid md:grid-cols-2">
+                        <div class="bg-gradient-to-br from-red-800 to-red-900 p-8 text-amber-100 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-8xl mb-4">🏔️</div>
+                                <h4 class="text-3xl font-bold text-amber-300 mb-2">Finca Los Altos</h4>
+                                <p class="text-xl">Nuestra finca principal</p>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">📍 Ubicación y Características</h5>
+                                    <p class="text-gray-700">Sector norte de Santa Lucía, a 680 msnm. Suelos pedregosos con excelente drenaje.</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">🌱 Superficie y Variedades</h5>
+                                    <p class="text-gray-700 mb-2">8 hectáreas plantadas</p>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="bg-red-100 text-red-900 px-3 py-1 rounded-full text-sm">Malbec</span>
+                                        <span class="bg-red-100 text-red-900 px-3 py-1 rounded-full text-sm">Cabernet Sauvignon</span>
+                                        <span class="bg-red-100 text-red-900 px-3 py-1 rounded-full text-sm">Syrah</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">🍷 Vinos que Produce</h5>
+                                    <p class="text-gray-700">Malbec Reserva, Cabernet Reserva, Blend Argus, Gran Reserva</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">⏰ Edad de las Vides</h5>
+                                    <p class="text-gray-700">15-20 años. Viñas en plena madurez productiva.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finca Valle Seco -->
+                <div class="card box-shadow-lg overflow-hidden reveal">
+                    <div class="grid md:grid-cols-2">
+                        <div class="order-2 md:order-1 p-8">
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">📍 Ubicación y Características</h5>
+                                    <p class="text-gray-700">Zona este de Santa Lucía, 620 msnm. Suelos franco-arenosos con buen contenido de calcio.</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">🌱 Superficie y Variedades</h5>
+                                    <p class="text-gray-700 mb-2">4 hectáreas plantadas</p>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="bg-amber-100 text-amber-900 px-3 py-1 rounded-full text-sm">Chardonnay</span>
+                                        <span class="bg-amber-100 text-amber-900 px-3 py-1 rounded-full text-sm">Torrontés</span>
+                                        <span class="bg-red-100 text-red-900 px-3 py-1 rounded-full text-sm">Malbec</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">🍷 Vinos que Produce</h5>
+                                    <p class="text-gray-700">Chardonnay, Torrontés, Malbec Clásico</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">⏰ Edad de las Vides</h5>
+                                    <p class="text-gray-700">10-15 años. Viñas jóvenes con excelente expresión frutal.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 bg-gradient-to-br from-amber-700 to-yellow-700 p-8 text-white flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-8xl mb-4">☀️</div>
+                                <h4 class="text-3xl font-bold mb-2">Finca Valle Seco</h4>
+                                <p class="text-xl">Blancos y expresión frutal</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finca Vieja Parcela -->
+                <div class="card box-shadow-lg overflow-hidden reveal">
+                    <div class="grid md:grid-cols-2">
+                        <div class="bg-gradient-to-br from-purple-900 to-indigo-900 p-8 text-amber-100 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-8xl mb-4">⭐</div>
+                                <h4 class="text-3xl font-bold text-amber-300 mb-2">Finca Vieja Parcela</h4>
+                                <p class="text-xl">Ediciones especiales</p>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">📍 Ubicación y Características</h5>
+                                    <p class="text-gray-700">Sur de Santa Lucía, 640 msnm. Suelos profundos con alta concentración mineral.</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">🌱 Superficie y Variedades</h5>
+                                    <p class="text-gray-700 mb-2">3 hectáreas plantadas</p>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="bg-purple-100 text-purple-900 px-3 py-1 rounded-full text-sm">Malbec</span>
+                                        <span class="bg-purple-100 text-purple-900 px-3 py-1 rounded-full text-sm">Syrah</span>
+                                        <span class="bg-pink-100 text-pink-900 px-3 py-1 rounded-full text-sm">Rosé</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">🍷 Vinos que Produce</h5>
+                                    <p class="text-gray-700">Gran Reserva Argus, Edición Cosecha, Rosé Premium</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-red-900 text-lg mb-2">⏰ Edad de las Vides</h5>
+                                    <p class="text-gray-700">25+ años. Cepas viejas de bajo rendimiento y alta calidad.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Variedades -->
+        <div class="mb-16">
+            <div class="text-center mb-10 reveal">
+                <h3 class="text-4xl font-serif font-bold text-red-900 mb-4">Nuestras Variedades</h3>
+                <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+                    8 variedades cuidadosamente seleccionadas para nuestro terroir
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                
+                <div class="card card-hover text-center p-6 reveal delay-1">
+                    <div class="text-6xl mb-3">🍇</div>
+                    <h4 class="font-bold text-red-900 text-xl mb-2">Malbec</h4>
+                    <p class="text-sm text-gray-600 mb-2">Variedad estrella</p>
+                    <p class="text-xs text-gray-700">6 hectáreas plantadas</p>
+                </div>
+
+                <div class="card card-hover text-center p-6 reveal delay-2">
+                    <div class="text-6xl mb-3">🍇</div>
+                    <h4 class="font-bold text-red-900 text-xl mb-2">Cabernet Sauvignon</h4>
+                    <p class="text-sm text-gray-600 mb-2">Estructura y elegancia</p>
+                    <p class="text-xs text-gray-700">3 hectáreas plantadas</p>
+                </div>
+
+                <div class="card card-hover text-center p-6 reveal delay-3">
+                    <div class="text-6xl mb-3">🍇</div>
+                    <h4 class="font-bold text-red-900 text-xl mb-2">Syrah</h4>
+                    <p class="text-sm text-gray-600 mb-2">Especiado y potente</p>
+                    <p class="text-xs text-gray-700">1.5 hectáreas plantadas</p>
+                </div>
+
+                <div class="card card-hover text-center p-6 reveal delay-4">
+                    <div class="text-6xl mb-3">🍇</div>
+                    <h4 class="font-bold text-amber-800 text-xl mb-2">Chardonnay</h4>
+                    <p class="text-sm text-gray-600 mb-2">Blanco premium</p>
+                    <p class="text-xs text-gray-700">2 hectáreas plantadas</p>
+                </div>
+
+                <div class="card card-hover text-center p-6 reveal delay-5">
+                    <div class="text-6xl mb-3">🌸</div>
+                    <h4 class="font-bold text-amber-800 text-xl mb-2">Torrontés</h4>
+                    <p class="text-sm text-gray-600 mb-2">Aromático argentino</p>
+                    <p class="text-xs text-gray-700">1.5 hectáreas plantadas</p>
+                </div>
+
+                <div class="card card-hover text-center p-6 reveal delay-6">
+                    <div class="text-6xl mb-3">🍇</div>
+                    <h4 class="font-bold text-red-900 text-xl mb-2">Bonarda</h4>
+                    <p class="text-sm text-gray-600 mb-2">Frutal y fresco</p>
+                    <p class="text-xs text-gray-700">0.5 hectáreas plantadas</p>
+                </div>
+
+                <div class="card card-hover text-center p-6 reveal delay-7">
+                    <div class="text-6xl mb-3">🍇</div>
+                    <h4 class="font-bold text-red-900 text-xl mb-2">Tempranillo</h4>
+                    <p class="text-sm text-gray-600 mb-2">Carácter español</p>
+                    <p class="text-xs text-gray-700">0.3 hectáreas plantadas</p>
+                </div>
+
+                <div class="card card-hover text-center p-6 reveal delay-8">
+                    <div class="text-6xl mb-3">🍇</div>
+                    <h4 class="font-bold text-amber-800 text-xl mb-2">Viognier</h4>
+                    <p class="text-sm text-gray-600 mb-2">Blanco aromático</p>
+                    <p class="text-xs text-gray-700">0.2 hectáreas plantadas</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Trabajo en el Viñedo -->
+        <div class="card box-shadow-lg p-8 mb-16 reveal">
+            <h3 class="text-3xl font-serif font-bold text-red-900 mb-8 text-center">Trabajo en el Viñedo</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="text-center">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">🌱</span>
+                    </div>
+                    <h4 class="font-bold text-red-900 mb-2">Poda Invernal</h4>
+                    <p class="text-sm text-gray-700">Selección de yemas para equilibrar producción y calidad</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">💧</span>
+                    </div>
+                    <h4 class="font-bold text-red-900 mb-2">Riego por Goteo</h4>
+                    <p class="text-sm text-gray-700">Control preciso del agua para estrés hídrico controlado</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">✂️</span>
+                    </div>
+                    <h4 class="font-bold text-red-900 mb-2">Raleo de Racimos</h4>
+                    <p class="text-sm text-gray-700">Reducción de carga para concentrar sabores</p>
+                    </div>
+
+                <div class="text-center">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">🤲</span>
+                    </div>
+                    <h4 class="font-bold text-red-900 mb-2">Cosecha Manual</h4>
+                    <p class="text-sm text-gray-700">Selección cuidadosa de cada racimo en su punto óptimo</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Sustentabilidad -->
+        <div class="bg-gradient-to-br from-green-800 to-green-900 rounded-lg shadow-xl p-12 text-amber-100 reveal">
+            <div class="text-center mb-8">
+                <div class="text-6xl mb-4">🌿</div>
+                <h3 class="text-4xl font-serif font-bold mb-4">Viticultura Sustentable</h3>
+                <p class="text-xl max-w-3xl mx-auto">
+                    Trabajamos en armonía con la naturaleza para preservar nuestros viñedos para las futuras generaciones
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="bg-green-700 rounded-lg p-6">
+                    <div class="text-4xl mb-3 text-center">♻️</div>
+                    <h4 class="font-bold text-xl mb-3 text-center text-amber-300">Manejo Integrado</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>• Control biológico de plagas</li>
+                        <li>• Uso mínimo de agroquímicos</li>
+                        <li>• Compost orgánico</li>
+                        <li>• Cobertura vegetal entre hileras</li>
+                    </ul>
+                </div>
+
+                <div class="bg-green-700 rounded-lg p-6">
+                    <div class="text-4xl mb-3 text-center">💧</div>
+                    <h4 class="font-bold text-xl mb-3 text-center text-amber-300">Gestión del Agua</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>• Riego por goteo eficiente</li>
+                        <li>• Sensores de humedad en suelo</li>
+                        <li>• Reciclaje de agua en bodega</li>
+                        <li>• Reducción 30% consumo de agua</li>
+                    </ul>
+                </div>
+
+                <div class="bg-green-700 rounded-lg p-6">
+                    <div class="text-4xl mb-3 text-center">🌍</div>
+                    <h4 class="font-bold text-xl mb-3 text-center text-amber-300">Biodiversidad</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>• Corredores biológicos</li>
+                        <li>• Reservas de flora nativa</li>
+                        <li>• Nidos para aves rapaces</li>
+                        <li>• Certificación orgánica en proceso</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="text-center mt-12 reveal">
+            <h3 class="text-4xl font-serif font-bold text-red-900 mb-6">Conocé Nuestros Viñedos</h3>
+            <p class="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+                Te invitamos a recorrer nuestras fincas y descubrir de dónde nacen nuestros vinos
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="visitas.html" class="btn btn-primary">
+                    Reservar Tour por Viñedos
+                </a>
+                <a href="vinos.html" class="btn btn-secondary bg-red-900 text-amber-100 border-red-900 hover:bg-red-800">
+                    Ver Nuestros Vinos
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 mt-16">
+        <div class="container mx-auto px-4 py-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Bodega Vinos Argus</h3>
+                    <p class="text-amber-200 text-sm">Productores de vinos premium en Santa Lucía, San Juan</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Navegación</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="home.html" class="hover:text-amber-300">Inicio</a></li>
+                        <li><a href="nosotros.html" class="hover:text-amber-300">Nuestra Bodega</a></li>
+                        <li><a href="vinos.html" class="hover:text-amber-300">Vinos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="visitas.html" class="hover:text-amber-300">Visitas</a></li>
+                        <li><a href="blog.html" class="hover:text-amber-300">Noticias</a></li>
+                        <li><a href="contacto.html" class="hover:text-amber-300">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Contacto</h4>
+                    <p class="text-sm">📍 Santa Lucía, San Juan</p>
+                    <p class="text-sm">📞 +54 264 XXX-XXXX</p>
+                    <p class="text-sm">✉️ info@bodegavinosargus.com</p>
+                </div>
+            </div>
+            <div class="border-t border-amber-700 pt-6 text-center text-sm">
+                <p>&copy; 2024 Bodega Vinos Argus. Bebé con moderación. Prohibida su venta a menores de 18 años.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5492641234567" class="whatsapp-float">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <button id="back-to-top" style="display: none;" class="fixed bottom-24 right-8 bg-amber-600 hover:bg-amber-700 text-white rounded-full p-3 shadow-lg transition-all z-50">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

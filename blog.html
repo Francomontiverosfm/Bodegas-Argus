@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noticias, eventos y novedades de Bodega Vinos Argus. Consejos de vino, maridajes y cultura vitivinícola.">
+    <meta name="keywords" content="blog vinos, noticias bodega, eventos, maridaje, cultura del vino">
+    <title>Bodega Vinos Argus - Blog | Noticias y Novedades</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-amber-50">
+    
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3 fade-in">
+                    <svg class="w-10 h-10 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                    </svg>
+                    <div>
+                        <h1 class="text-3xl font-serif font-bold">Bodega Vinos Argus</h1>
+                        <p class="text-sm text-amber-300 italic">Viñedos en Santa Lucía, San Juan</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-1">
+                    <a href="home.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Inicio</a>
+                    <a href="nosotros.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestra Bodega</a>
+                    <a href="vinos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Nuestros Vinos</a>
+                    <a href="vinedos.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Viñedos</a>
+                    <a href="visitas.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Visitanos</a>
+                    <a href="blog.html" class="px-4 py-2 rounded bg-amber-600 text-white font-semibold transition-all">Noticias</a>
+                    <a href="contacto.html" class="px-4 py-2 rounded text-amber-100 hover:bg-red-700 transition-all">Contacto</a>
+                </nav>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-amber-100">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden">
+        <div class="flex flex-col p-6 space-y-4">
+            <button id="close-mobile-menu" class="self-end text-amber-100 mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <a href="home.html" class="px-4 py-3 rounded hover:bg-red-700">Inicio</a>
+            <a href="nosotros.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestra Bodega</a>
+            <a href="vinos.html" class="px-4 py-3 rounded hover:bg-red-700">Nuestros Vinos</a>
+            <a href="vinedos.html" class="px-4 py-3 rounded hover:bg-red-700">Viñedos</a>
+            <a href="visitas.html" class="px-4 py-3 rounded hover:bg-red-700">Visitanos</a>
+            <a href="blog.html" class="px-4 py-3 rounded bg-amber-600 text-white font-semibold">Noticias</a>
+            <a href="contacto.html" class="px-4 py-3 rounded hover:bg-red-700">Contacto</a>
+        </div>
+    </div>
+
+    <main class="container mx-auto px-4 py-8">
+        
+        <!-- Page Title -->
+        <div class="text-center mb-12 reveal">
+            <h2 class="text-5xl font-serif font-bold text-red-900 mb-4 gradient-text">Blog & Noticias</h2>
+            <div class="w-24 h-1 bg-amber-600 mx-auto mb-4"></div>
+            <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+                Novedades, consejos y cultura del vino desde nuestra bodega
+            </p>
+        </div>
+
+        <!-- Categorías -->
+        <div class="flex flex-wrap justify-center gap-3 mb-12 reveal">
+            <button class="filter-btn active px-6 py-2 rounded-lg bg-amber-600 text-white font-semibold" data-filter="all">Todos</button>
+            <button class="filter-btn px-6 py-2 rounded-lg bg-gray-200 hover:bg-amber-600 hover:text-white font-semibold transition-all" data-filter="eventos">Eventos</button>
+            <button class="filter-btn px-6 py-2 rounded-lg bg-gray-200 hover:bg-amber-600 hover:text-white font-semibold transition-all" data-filter="cosecha">Cosecha</button>
+            <button class="filter-btn px-6 py-2 rounded-lg bg-gray-200 hover:bg-amber-600 hover:text-white font-semibold transition-all" data-filter="maridaje">Maridaje</button>
+            <button class="filter-btn px-6 py-2 rounded-lg bg-gray-200 hover:bg-amber-600 hover:text-white font-semibold transition-all" data-filter="consejos">Consejos</button>
+        </div>
+
+        <!-- Artículo Destacado -->
+        <div class="card box-shadow-lg overflow-hidden mb-12 reveal" data-category="cosecha">
+            <div class="grid md:grid-cols-2 gap-0">
+                <div class="bg-gradient-to-br from-green-800 to-green-900 p-12 flex items-center justify-center">
+                    <div class="text-center text-amber-100">
+                        <div class="inline-block bg-amber-600 text-white text-xs px-3 py-1 rounded-full mb-4 font-bold">
+                            DESTACADO
+                        </div>
+                        <div class="text-8xl mb-6">🍇</div>
+                        <h3 class="text-3xl font-serif font-bold mb-2">Cosecha 2024</h3>
+                        <p class="text-sm text-amber-300">15 de Marzo, 2024</p>
+                    </div>
+                </div>
+                <div class="p-8 bg-white">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">Cosecha</span>
+                        <span class="text-gray-500 text-sm">• 5 min lectura</span>
+                    </div>
+                    <h4 class="text-2xl font-bold text-red-900 mb-4">
+                        Comenzó la Cosecha 2024: Una Temporada Excepcional
+                    </h4>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        Iniciamos la cosecha de nuestras primeras parcelas de Chardonnay con excelente estado sanitario 
+                        y óptima madurez. Las condiciones climáticas de este año nos anticipan una cosecha de gran calidad, 
+                        con uvas que expresan perfectamente nuestro terroir de Santa Lucía.
+                    </p>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        Nuestro equipo trabajó durante todo el ciclo para lograr un equilibrio perfecto entre producción 
+                        y calidad. Los análisis de laboratorio confirman excelentes niveles de azúcar y acidez.
+                    </p>
+                    <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold flex items-center">
+                        Leer artículo completo
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid de Artículos -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            
+            <!-- Artículo 1 -->
+            <div class="card card-hover reveal delay-1" data-category="eventos">
+                <div class="bg-gradient-to-br from-purple-800 to-purple-900 p-6 text-center">
+                    <div class="text-6xl mb-2">🎉</div>
+                    <span class="bg-purple-600 text-white text-xs px-3 py-1 rounded-full font-semibold">Eventos</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">10 de Diciembre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        Cena de Fin de Año en la Bodega
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        Te invitamos a celebrar el fin de año en nuestra bodega con una cena maridada especial. 
+                        Menú de 5 pasos con nuestros mejores vinos. Cupos limitados.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">3 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artículo 2 -->
+            <div class="card card-hover reveal delay-2" data-category="maridaje">
+                <div class="bg-gradient-to-br from-red-800 to-red-900 p-6 text-center">
+                    <div class="text-6xl mb-2">🍽️</div>
+                    <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full font-semibold">Maridaje</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">5 de Diciembre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        Guía de Maridaje para Asados Argentinos
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        Descubrí qué vinos de nuestra bodega son perfectos para cada corte de carne. 
+                        Tips de temperatura, servicio y combinaciones ideales.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">6 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artículo 3 -->
+            <div class="card card-hover reveal delay-3" data-category="consejos">
+                <div class="bg-gradient-to-br from-amber-600 to-yellow-600 p-6 text-center">
+                    <div class="text-6xl mb-2">💡</div>
+                    <span class="bg-amber-700 text-white text-xs px-3 py-1 rounded-full font-semibold">Consejos</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">28 de Noviembre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        Cómo Conservar tus Vinos en Casa
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        Consejos prácticos para almacenar correctamente tus vinos sin necesidad de una cava profesional. 
+                        Temperatura, humedad y posición ideal.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">4 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artículo 4 -->
+            <div class="card card-hover reveal delay-4" data-category="cosecha">
+                <div class="bg-gradient-to-br from-green-700 to-green-800 p-6 text-center">
+                    <div class="text-6xl mb-2">🌱</div>
+                    <span class="bg-green-600 text-white text-xs px-3 py-1 rounded-full font-semibold">Cosecha</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">20 de Noviembre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        Poda Verde: Cuidando la Próxima Cosecha
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        En plena primavera realizamos las tareas de poda verde en nuestros viñedos. 
+                        Conocé por qué es fundamental para la calidad de las uvas.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">5 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artículo 5 -->
+            <div class="card card-hover reveal delay-5" data-category="eventos">
+                <div class="bg-gradient-to-br from-pink-700 to-pink-800 p-6 text-center">
+                    <div class="text-6xl mb-2">🎓</div>
+                    <span class="bg-pink-600 text-white text-xs px-3 py-1 rounded-full font-semibold">Eventos</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">15 de Noviembre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        Workshop de Cata: Nivel Inicial
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        Dictamos nuestro primer workshop de cata para principiantes. 
+                        Una experiencia educativa y divertida con 30 participantes.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">3 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artículo 6 -->
+            <div class="card card-hover reveal delay-6" data-category="maridaje">
+                <div class="bg-gradient-to-br from-orange-700 to-red-700 p-6 text-center">
+                    <div class="text-6xl mb-2">🧀</div>
+                    <span class="bg-orange-600 text-white text-xs px-3 py-1 rounded-full font-semibold">Maridaje</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">8 de Noviembre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        Vinos y Quesos: La Combinación Perfecta
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        Exploramos las mejores combinaciones entre nuestros vinos y quesos artesanales argentinos. 
+                        Desde suaves hasta los más intensos.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">7 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artículo 7 -->
+            <div class="card card-hover reveal delay-1" data-category="consejos">
+                <div class="bg-gradient-to-br from-blue-700 to-blue-800 p-6 text-center">
+                    <div class="text-6xl mb-2">🌡️</div>
+                    <span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full font-semibold">Consejos</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">1 de Noviembre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        La Temperatura Perfecta para Servir Vino
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        Guía completa sobre las temperaturas ideales de servicio para cada tipo de vino. 
+                        Evitá los errores más comunes.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">5 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artículo 8 -->
+            <div class="card card-hover reveal delay-2" data-category="eventos">
+                <div class="bg-gradient-to-br from-indigo-700 to-indigo-800 p-6 text-center">
+                    <div class="text-6xl mb-2">🏆</div>
+                    <span class="bg-indigo-600 text-white text-xs px-3 py-1 rounded-full font-semibold">Eventos</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">25 de Octubre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        Nuestro Malbec Gana Medalla de Oro
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        Gran reconocimiento en el Concurso Internacional de Vinos. 
+                        Nuestro Malbec Reserva 2021 obtuvo medalla de oro.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">4 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artículo 9 -->
+            <div class="card card-hover reveal delay-3" data-category="cosecha">
+                <div class="bg-gradient-to-br from-teal-700 to-teal-800 p-6 text-center">
+                    <div class="text-6xl mb-2">💧</div>
+                    <span class="bg-teal-600 text-white text-xs px-3 py-1 rounded-full font-semibold">Cosecha</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-sm text-gray-500 mb-2">18 de Octubre, 2024</p>
+                    <h4 class="text-xl font-bold text-red-900 mb-3">
+                        Riego Sustentable en Nuestros Viñedos
+                    </h4>
+                    <p class="text-gray-700 text-sm mb-4 leading-relaxed">
+                        Implementamos nuevas tecnologías para optimizar el uso del agua en nuestras fincas. 
+                        Compromiso con el medio ambiente.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-gray-500">6 min lectura</span>
+                        <a href="#" class="text-amber-600 hover:text-amber-700 font-semibold text-sm">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="bg-gradient-to-br from-red-900 to-red-800 rounded-lg shadow-xl p-12 text-center text-amber-100 reveal">
+            <div class="text-6xl mb-6">📧</div>
+            <h3 class="text-4xl font-serif font-bold mb-4">Suscribite a Nuestro Newsletter</h3>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Recibí las últimas noticias, eventos y promociones exclusivas directamente en tu email
+            </p>
+            <div class="max-w-md mx-auto">
+                <div class="flex gap-2">
+                    <input 
+                        type="email" 
+                        placeholder="Tu email" 
+                        class="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-amber-600"
+                    >
+                    <button class="btn btn-primary bg-amber-600 hover:bg-amber-700 whitespace-nowrap">
+                        Suscribirme
+                    </button>
+                </div>
+                <p class="text-sm text-amber-300 mt-3">No spam. Cancela cuando quieras.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-red-900 via-red-800 to-red-900 text-amber-100 mt-16">
+        <div class="container mx-auto px-4 py-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Bodega Vinos Argus</h3>
+                    <p class="text-amber-200 text-sm">Productores de vinos premium en Santa Lucía, San Juan</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Navegación</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="home.html" class="hover:text-amber-300">Inicio</a></li>
+                        <li><a href="nosotros.html" class="hover:text-amber-300">Nuestra Bodega</a></li>
+                        <li><a href="vinos.html" class="hover:text-amber-300">Vinos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="visitas.html" class="hover:text-amber-300">Visitas</a></li>
+                        <li><a href="blog.html" class="hover:text-amber-300">Noticias</a></li>
+                        <li><a href="contacto.html" class="hover:text-amber-300">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-amber-300 mb-4">Contacto</h4>
+                    <p class="text-sm">📍 Santa Lucía, San Juan</p>
+                    <p class="text-sm">📞 +54 264 XXX-XXXX</p>
+                    <p class="text-sm">✉️ info@bodegavinosargus.com</p>
+                </div>
+            </div>
+            <div class="border-t border-amber-700 pt-6 text-center text-sm">
+                <p>&copy; 2024 Bodega Vinos Argus. Bebé con moderación. Prohibida su venta a menores de 18 años.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5492641234567" class="whatsapp-float">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <button id="back-to-top" style="display: none;" class="fixed bottom-24 right-8 bg-amber-600 hover:bg-amber-700 text-white rounded-full p-3 shadow-lg transition-all z-50">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
